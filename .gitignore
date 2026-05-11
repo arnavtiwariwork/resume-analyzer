@@ -1,0 +1,22 @@
+﻿# Virtual environment
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+.pycache/
+
+# Saved models (large files)
+saved_models/
+
+# Environment variables
+.env
+
+# VS Code
+.vs/
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db

@@ -1,0 +1,16 @@
+fastapi
+uvicorn[standard]
+pydantic
+python-multipart
+scikit-learn
+pandas
+numpy
+scipy
+joblib
+spacy
+nltk
+tensorflow
+streamlit
+python-dotenv
+PyMuPDF
+python-docx

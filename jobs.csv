@@ -1,0 +1,21 @@
+job_id,title,category,required_skills,description,experience_years
+1,Python Developer,Software Engineering,"python,django,rest api,sql,git","Build backend systems using Python and Django.",2
+2,Data Scientist,Data Science,"python,machine learning,pandas,numpy,scikit-learn,statistics","Analyze data and build ML models.",3
+3,Frontend Developer,Web Development,"javascript,react,html,css,typescript","Build responsive web interfaces.",2
+4,DevOps Engineer,DevOps,"docker,kubernetes,ci/cd,linux,aws,terraform","Manage cloud infrastructure and deployments.",4
+5,Machine Learning Engineer,Data Science,"python,tensorflow,keras,pytorch,mlops,deep learning","Deploy ML models to production.",4
+6,Data Analyst,Data Analytics,"excel,sql,tableau,power bi,python,statistics","Analyze business data and create dashboards.",2
+7,Backend Developer,Software Engineering,"java,spring boot,rest api,microservices,sql","Develop scalable backend services.",3
+8,Cloud Architect,Cloud Computing,"aws,azure,gcp,terraform,kubernetes,networking","Design and manage cloud solutions.",6
+9,NLP Engineer,Data Science,"python,nlp,spacy,transformers,bert,text classification","Build natural language processing systems.",3
+10,Full Stack Developer,Web Development,"javascript,react,node.js,python,sql,rest api","Build both frontend and backend systems.",3
+11,Cybersecurity Analyst,Security,"networking,penetration testing,siem,linux,python","Protect systems from cyber threats.",3
+12,iOS Developer,Mobile Development,"swift,xcode,ios,rest api,core data","Build iOS applications for Apple devices.",2
+13,Android Developer,Mobile Development,"kotlin,java,android studio,rest api,firebase","Build Android applications.",2
+14,QA Engineer,Quality Assurance,"selenium,pytest,manual testing,ci/cd,python,java","Ensure software quality through testing.",2
+15,Product Manager,Management,"agile,scrum,roadmapping,stakeholder management,jira","Lead product development lifecycle.",5
+16,UI/UX Designer,Design,"figma,adobe xd,prototyping,user research,wireframing","Design intuitive user interfaces.",3
+17,Database Administrator,Database,"sql,postgresql,mysql,mongodb,performance tuning","Manage and optimize databases.",4
+18,Blockchain Developer,Blockchain,"solidity,ethereum,web3,smart contracts,python","Build decentralized applications.",3
+19,Site Reliability Engineer,DevOps,"python,linux,monitoring,kubernetes,incident management","Maintain system reliability and uptime.",4
+20,AI Research Scientist,Research,"python,deep learning,pytorch,research,mathematics,nlp","Conduct AI/ML research and publish findings.",5
